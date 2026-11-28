@@ -63,7 +63,7 @@ window.CONFIG = {
   pix: {
     ativo: true,
     chave: "11983532492",
-    posicao: {"left":29.068370607028754,"top":71.8250896805022,"width":42.894562450079874,"height":4.632691840858734}
+    posicao: {"left":33.56676692292332,"top":72.74569156509432,"width":50.05111197084665,"height":3.712089956266625}
   },
 
   // ----- TEXTOS DOS BOTÕES -----------------------------------------------
@@ -90,9 +90,9 @@ window.CONFIG = {
   // mostrarTexto: true mostra “Voltar”; false deixa apenas a área clicável.
   // A posição pode ser alterada no editor ?editor=1.
   botoesVoltar: {
-    presentes: { mostrarTexto:false, posicao: {"left":24.2,"top":83.6,"width":48.25240552615814,"height":5.61357710872642} },
-    dresscode: { mostrarTexto:false, posicao: {"left":30.281469648562297,"top":84.58400621694679,"width":39.22046600439297,"height":5.0793992128466705} },
-    manual: { mostrarTexto:false, posicao: {"left":29.66802927815495,"top":84.3538491611661,"width":41.060693515375405,"height":5.309555171188598} }
+    presentes: { mostrarTexto:false, posicao: {"left":18.27030001996805,"top":83.6,"width":62.3610348442492,"height":5.843723190119328} },
+    dresscode: { mostrarTexto:false, posicao: {"left":22.920450404353033,"top":86.54028302682747,"width":52.920140275559106,"height":5.654773195839179} },
+    manual: { mostrarTexto:false, posicao: {"left":19.64885682907348,"top":85.61967016784757,"width":61.09903841353834,"height":5.884929154181107} }
   },
 
   // ----- POSIÇÃO DOS BOTÕES NA TELA PRINCIPAL ----------------------------
@@ -101,11 +101,11 @@ window.CONFIG = {
   //   left/top: canto superior esquerdo do botão
   //   width/height: tamanho do botão
     hotspots: {
-        confirm: { left:23.813912676518303, top:62.767526587169115, width:12.89594304816294, height:7.421642932577662 },
-        map: { left:43.55821042428059, top:63.11272794326478, width:13.158295580151702, height:6.681785706893529 },
-        gift: { left:64.21144792020782, top:62.871764959008175, width:12.615012854432905, height:7.377663130789937 },
-        dress: { left:23.813912676518303, top:73.11343239168711, width:12.615012854432905, height:7.032430839435218 },
-        manual: { left:43.5582, top:73.1, width:13.1583, height:7.03 }
+        confirm: { left:12.363436563299453, top:58.739908706221556, width:20.052492568929715, height:9.83821190524415 },
+        map: { left:40.08216272559848, top:58.62480912002117, width:20.519314824360965, height:10.249102645545033 },
+        gift: { left:68.09641946573497, top:58.729065257853925, width:18.953667881389773, height:10.484679127145387 },
+        dress: { left:25.858641111023097, top:73.22851421189381, width:19.567092651757186, height:10.829902638989868 },
+        manual: { left:54.395266942891375, top:73.67537398299251, width:18.679076133186904, height:10.13701599635545 }
   },
 
   // ----- CONTAGEM REGRESSIVA ---------------------------------------------
