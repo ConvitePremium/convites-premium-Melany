@@ -23,21 +23,21 @@ window.CONFIG = {
   // ----- IDENTIDADE DO CONVITE -------------------------------------------
   // Nome do aniversariante. Aparece no título da aba do navegador e nos
   // textos automáticos do convite.
-  nome: "Ana Clara",
+  nome: "Melany",
 
   // ----- WHATSAPP (CONFIRMAR PRESENÇA) -----------------------------------
   // numero: DDI + DDD + número, SÓ DÍGITOS (sem +, espaço, parênteses ou traço).
   //         Ex.: 55 (Brasil) + 31 (DDD) + 985657116 -> "5531985657116"
   // mensagem: texto que já vem pré-preenchido quando a pessoa abre o WhatsApp.
   whatsapp: {
-    numero: "5588994897535",
-    mensagem: "Olá! Confirmo minha presença no aniversário da Ana Clara."
+    numero: "5511983532492",
+    mensagem: "Olá! Confirmo minha presença no aniversário da Melany."
   },
 
   // ----- LOCALIZAÇÃO (BOTÃO MAPA) ----------------------------------------
   // Link completo do Google Maps. Abra o local no Maps, clique em "Compartilar"
   // -> "Copiar link" e cole aqui (mantenha as aspas).
-  mapa: "https://maps.app.goo.gl/kUAMioLLCSFJwqkv5",
+  mapa: "https://maps.app.goo.gl/Bt25feyjddiXg3SE8",
 
   // ----- QUAIS TELAS APARECEM --------------------------------------------
   // video:     true  -> toca o vídeo (assets/video.mp4) depois da abertura.
@@ -51,7 +51,7 @@ window.CONFIG = {
     presentes: true,
     dresscode: true,
     manual: true,
-    programacao: true,
+    programacao: false,
     contagem: false
   },
 
@@ -62,7 +62,7 @@ window.CONFIG = {
   // posicao: ajuste pelo editor visual (?editor=1), escolhendo “PIX (copiar chave)”.
   pix: {
     ativo: true,
-    chave: "22003483713",
+    chave: "11983532492",
     posicao: {"left":29.068370607028754,"top":71.8250896805022,"width":42.894562450079874,"height":4.632691840858734}
   },
 
@@ -92,7 +92,6 @@ window.CONFIG = {
   botoesVoltar: {
     presentes: { mostrarTexto:false, posicao: {"left":24.2,"top":83.6,"width":48.25240552615814,"height":5.61357710872642} },
     dresscode: { mostrarTexto:false, posicao: {"left":30.281469648562297,"top":84.58400621694679,"width":39.22046600439297,"height":5.0793992128466705} },
-    programacao: { mostrarTexto:false, posicao: {left:25,top:84,width:50,height:7} },
     manual: { mostrarTexto:false, posicao: {"left":29.66802927815495,"top":84.3538491611661,"width":41.060693515375405,"height":5.309555171188598} }
   },
 
@@ -106,8 +105,7 @@ window.CONFIG = {
         map: { left:43.55821042428059, top:63.11272794326478, width:13.158295580151702, height:6.681785706893529 },
         gift: { left:64.21144792020782, top:62.871764959008175, width:12.615012854432905, height:7.377663130789937 },
         dress: { left:23.813912676518303, top:73.11343239168711, width:12.615012854432905, height:7.032430839435218 },
-        manual: { left:43.5582, top:73.1, width:13.1583, height:7.03 },
-        programacao: { left:64.2114, top:73.1, width:12.615, height:7.03 }
+        manual: { left:43.5582, top:73.1, width:13.1583, height:7.03 }
   },
 
   // ----- CONTAGEM REGRESSIVA ---------------------------------------------
@@ -129,6 +127,6 @@ window.CONFIG = {
   // volume: de 0 (mudo) a 1 (máximo). O padrão 0.30 é agradável e não
   //         briga com o áudio do vídeo.
   musica: {
-    volume: 0.30
+    volume: 0.70
   }
 };
